@@ -39,3 +39,20 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+ 
+# Database 
+*.db 
+*.sqlite 
+*.sqlite3 
+ 
+# Prisma generated files 
+/prisma/node_modules/.prisma/ 
+ 
+# Media files (optional - if you don't want them on GitHub) 
+/public/covers/ 
+/public/songs/ 
+ 
+# Environment variables 
+.env 
+.env.local 
+.env.* 
